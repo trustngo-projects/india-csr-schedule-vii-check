@@ -1,0 +1,15 @@
+{
+  "name": "india-csr-schedule-vii-check",
+  "version": "1.0.0",
+  "description": "Does a project count as CSR spending in India? Schedule VII of the Companies Act, 2013 and the Rule 2(1)(d) exclusions, as dependency-free JavaScript.",
+  "type": "module",
+  "exports": {
+    ".": "./src/csr-activity.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["india", "csr", "schedule-vii", "companies-act", "section-135", "ngo", "digital-public-good"],
+  "author": "Trustngo Projects and Innovations",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
